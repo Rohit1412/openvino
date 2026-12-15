@@ -1,0 +1,35 @@
+2027.0.0-75600-30827665c3a 11th Gen Intel(R) Core(TM) i5-11400H @ 2.70GHz {'threads': 6, 'pairs': 4, 'seconds': 0.2, 'suite': 'all', 'output': 'shapes.csv'}
+(1024, 8, 6, 133, 7) ('brgconv_avx512_f32', 'acdb', 'probe,bias,activation', 2) ('jit_avx512_f32', 'acdb', 'probe,bias,activation', 2)
+paired latency change % -36.1 wins 4
+(768, 16, 12, 133, 7) ('brgconv_avx512_f32', 'acdb', 'probe,bias,activation', 2) ('jit_avx512_f32', 'acdb', 'probe,bias,activation', 2)
+paired latency change % -39.1 wins 4
+(768, 8, 6, 133, 7) ('brgconv_avx512_f32', 'acdb', 'probe,bias,activation', 2) ('jit_avx512_f32', 'acdb', 'probe,bias,activation', 2)
+paired latency change % -49.0 wins 4
+(576, 16, 12, 133, 7) ('brgconv_avx512_f32', 'acdb', 'probe,bias,activation', 2) ('jit_avx512_f32', 'acdb', 'probe,bias,activation', 2)
+paired latency change % -35.5 wins 4
+(768, 16, 12, 64, 7) ('brgconv_avx512_f32', 'acdb', 'probe,bias,activation', 2) ('jit_avx512_f32', 'acdb', 'probe,bias,activation', 2)
+paired latency change % -21.0 wins 4
+(768, 16, 12, 128, 7) ('brgconv_avx512_f32', 'acdb', 'probe,bias,activation', 2) ('jit_avx512_f32', 'acdb', 'probe,bias,activation', 2)
+paired latency change % -23.3 wins 4
+(768, 16, 12, 144, 7) ('brgconv_avx512_f32', 'acdb', 'probe,bias,activation', 2) ('jit_avx512_f32', 'acdb', 'probe,bias,activation', 2)
+paired latency change % -38.0 wins 4
+(768, 16, 12, 256, 7) ('brgconv_avx512_f32', 'acdb', 'probe,bias,activation', 2) ('jit_avx512_f32', 'acdb', 'probe,bias,activation', 2)
+paired latency change % -29.6 wins 4
+(768, 16, 12, 133, 3) ('brgconv_avx512_f32', 'acdb', 'probe,bias,activation', 2) ('jit_avx512_f32', 'acdb', 'probe,bias,activation', 2)
+paired latency change % -4.1 wins 3
+(768, 16, 12, 133, 5) ('brgconv_avx512_f32', 'acdb', 'probe,bias,activation', 2) ('jit_avx512_f32', 'acdb', 'probe,bias,activation', 2)
+paired latency change % -33.1 wins 3
+(768, 32, 24, 133, 7) ('brgconv_avx512_f32', 'acdb', 'probe,bias,activation', 2) ('jit_avx512_f32', 'acdb', 'probe,bias,activation', 2)
+paired latency change % -25.3 wins 4
+(256, 16, 12, 133, 7) ('brgconv_avx512_f32', 'acdb', 'probe,bias,activation', 2) ('jit_avx512_f32', 'acdb', 'probe,bias,activation', 2)
+paired latency change % -23.4 wins 4
+(64, 16, 12, 133, 7) ('brgconv_avx512_f32', 'acdb', 'probe,bias,activation', 2) ('jit_avx512_f32', 'acdb', 'probe,bias,activation', 2)
+paired latency change % -1.1 wins 2
+(64, 56, 56, 64, 3) ('brgconv_avx512_f32', 'acdb', 'probe,bias,activation', 2) ('jit_avx512_f32', 'acdb', 'probe,bias,activation', 2)
+paired latency change % 12.1 wins 0
+(128, 28, 28, 128, 3) ('brgconv_avx512_f32', 'acdb', 'probe,bias,activation', 2) ('jit_avx512_f32', 'acdb', 'probe,bias,activation', 2)
+paired latency change % 0.6 wins 2
+(256, 14, 14, 256, 3) ('brgconv_avx512_f32', 'acdb', 'probe,bias,activation', 2) ('jit_avx512_f32', 'acdb', 'probe,bias,activation', 2)
+paired latency change % 11.7 wins 0
+(512, 7, 7, 512, 3) ('brgconv_avx512_f32', 'acdb', 'probe,bias,activation', 2) ('jit_avx512_f32', 'acdb', 'probe,bias,activation', 2)
+paired latency change % -2.2 wins 2

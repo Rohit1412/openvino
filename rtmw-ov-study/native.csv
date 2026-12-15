@@ -1,0 +1,25 @@
+model,config,input_id,PERFORMANCE_HINT,INFERENCE_NUM_THREADS,ENABLE_HYPER_THREADING,NUM_STREAMS,OPTIMAL_NUMBER_OF_INFER_REQUESTS,INFERENCE_PRECISION_HINT,max_delta_from_default,max_delta_from_input_0,requests,count,fps,process_cpu_pct,median_ms,p95_ms
+rtmw_l_simcc_cocktail14_256x192,default,0,LATENCY,6,False,1,1,<Type: 'float32'>,0.0,0.0,1,83,27.5,49.7,35.63,40.82
+rtmw_l_simcc_cocktail14_256x192,default,1,LATENCY,6,False,1,1,<Type: 'float32'>,0.0,0.06903953850269318,1,84,27.81,49.7,35.72,37.96
+rtmw_l_simcc_cocktail14_256x192,default,2,LATENCY,6,False,1,1,<Type: 'float32'>,0.0,0.08610053360462189,1,81,26.99,49.5,36.37,39.73
+rtmw_l_simcc_cocktail14_256x192,threads_only,0,LATENCY,6,False,1,1,<Type: 'float32'>,0.0,0.0,1,77,25.5,46.9,37.03,45.0
+rtmw_l_simcc_cocktail14_256x192,threads_only,1,LATENCY,6,False,1,1,<Type: 'float32'>,0.0,0.06903953850269318,1,77,25.54,48.7,36.93,47.5
+rtmw_l_simcc_cocktail14_256x192,threads_only,2,LATENCY,6,False,1,1,<Type: 'float32'>,0.0,0.08610053360462189,1,77,25.67,49.0,37.43,45.46
+rtmw_l_simcc_cocktail14_256x192,threads_and_ht,0,LATENCY,12,True,1,1,<Type: 'float32'>,2.980232238769531e-07,0.0,1,75,24.91,93.3,39.21,45.43
+rtmw_l_simcc_cocktail14_256x192,threads_and_ht,1,LATENCY,12,True,1,1,<Type: 'float32'>,3.5762786865234375e-07,0.06903956830501556,1,69,22.63,85.8,41.25,55.24
+rtmw_l_simcc_cocktail14_256x192,threads_and_ht,2,LATENCY,12,True,1,1,<Type: 'float32'>,3.129243850708008e-07,0.08610056340694427,1,70,23.18,86.8,40.75,51.5
+rtmw_l_simcc_cocktail14_256x192,throughput,0,THROUGHPUT,12,True,6,6,<Type: 'float32'>,2.980232238769531e-07,0.0,6,85,26.24,72.3,,
+rtmw_l_simcc_cocktail14_256x192,throughput,1,THROUGHPUT,12,True,6,6,<Type: 'float32'>,3.5762786865234375e-07,0.06903956830501556,6,91,28.87,83.0,,
+rtmw_l_simcc_cocktail14_256x192,throughput,2,THROUGHPUT,12,True,6,6,<Type: 'float32'>,3.129243850708008e-07,0.08610056340694427,6,91,29.05,87.1,,
+rtmw_m_simcc_cocktail14_256x192,default,0,LATENCY,6,False,1,1,<Type: 'float32'>,0.0,0.0,1,135,44.67,49.6,22.02,24.63
+rtmw_m_simcc_cocktail14_256x192,default,1,LATENCY,6,False,1,1,<Type: 'float32'>,0.0,0.062175408005714417,1,126,41.78,48.7,22.78,29.47
+rtmw_m_simcc_cocktail14_256x192,default,2,LATENCY,6,False,1,1,<Type: 'float32'>,0.0,0.09874515980482101,1,133,44.06,49.2,22.17,25.44
+rtmw_m_simcc_cocktail14_256x192,threads_only,0,LATENCY,6,False,1,1,<Type: 'float32'>,0.0,0.0,1,134,44.62,49.6,22.14,24.81
+rtmw_m_simcc_cocktail14_256x192,threads_only,1,LATENCY,6,False,1,1,<Type: 'float32'>,0.0,0.062175408005714417,1,134,44.46,49.4,22.13,24.4
+rtmw_m_simcc_cocktail14_256x192,threads_only,2,LATENCY,6,False,1,1,<Type: 'float32'>,0.0,0.09874515980482101,1,135,44.84,49.6,22.07,23.87
+rtmw_m_simcc_cocktail14_256x192,threads_and_ht,0,LATENCY,12,True,1,1,<Type: 'float32'>,3.5762786865234375e-07,0.0,1,130,43.22,93.9,22.44,28.08
+rtmw_m_simcc_cocktail14_256x192,threads_and_ht,1,LATENCY,12,True,1,1,<Type: 'float32'>,2.8312206268310547e-07,0.06217531859874725,1,132,43.89,95.9,22.45,25.05
+rtmw_m_simcc_cocktail14_256x192,threads_and_ht,2,LATENCY,12,True,1,1,<Type: 'float32'>,4.172325134277344e-07,0.09874490648508072,1,131,43.59,95.1,22.33,28.28
+rtmw_m_simcc_cocktail14_256x192,throughput,0,THROUGHPUT,12,True,6,6,<Type: 'float32'>,0.0,0.0,6,158,51.33,88.3,,
+rtmw_m_simcc_cocktail14_256x192,throughput,1,THROUGHPUT,12,True,6,6,<Type: 'float32'>,0.0,0.062175408005714417,6,159,51.51,89.4,,
+rtmw_m_simcc_cocktail14_256x192,throughput,2,THROUGHPUT,12,True,6,6,<Type: 'float32'>,0.0,0.09874515980482101,6,147,47.48,81.8,,

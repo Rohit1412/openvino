@@ -1,0 +1,26 @@
+{
+  "sha": "45e294d0608924decde18281199629dc61f4bf53",
+  "modelId": "michele-xilo/rtmpose-onnx",
+  "siblings": [
+    {
+      "rfilename": "rtmw_l_simcc_cocktail14_256x192.onnx",
+      "blobId": "503a293886d26fe1cb036d51a07b0f2d20de6d5c",
+      "size": 228837667,
+      "lfs": {
+        "sha256": "351b56c1c72e7fbcd08d27dda8e03000118ee5dd24ac32e0763af607a30b833f",
+        "size": 228837667,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "rtmw_m_simcc_cocktail14_256x192.onnx",
+      "blobId": "b84d550d375117958a3a312fc7822e293551355f",
+      "size": 129084952,
+      "lfs": {
+        "sha256": "9a5dff15c45a1c19ce24ca79ce0ac890cff20b7e3b65b3307a84bdb60acd5ab3",
+        "size": 129084952,
+        "pointerSize": 134
+      }
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+2027.0.0-75600-30827665c3a 11th Gen Intel(R) Core(TM) i5-11400H @ 2.70GHz {'threads': 1, 'pairs': 4, 'seconds': 0.2, 'suite': 'heads', 'output': 'heads_1t.csv'}
+(1024, 8, 6, 133, 7) ('brgconv_avx512_f32', 'acdb', 'probe,bias,activation', 2) ('jit_avx512_f32', 'acdb', 'probe,bias,activation', 2)
+paired latency change % -18.8 wins 4
+(768, 16, 12, 133, 7) ('brgconv_avx512_f32', 'acdb', 'probe,bias,activation', 2) ('jit_avx512_f32', 'acdb', 'probe,bias,activation', 2)
+paired latency change % -17.7 wins 4
+(768, 8, 6, 133, 7) ('brgconv_avx512_f32', 'acdb', 'probe,bias,activation', 2) ('jit_avx512_f32', 'acdb', 'probe,bias,activation', 2)
+paired latency change % -26.9 wins 4
+(576, 16, 12, 133, 7) ('brgconv_avx512_f32', 'acdb', 'probe,bias,activation', 2) ('jit_avx512_f32', 'acdb', 'probe,bias,activation', 2)
+paired latency change % -12.3 wins 4

@@ -1,0 +1,16 @@
+rtmw_l_simcc_cocktail14_256x192 LATENCY default n= 3 {'threads': 6.0, 'streams': 1.0, 'requests': 1.0, 'median_ms': 43.24, 'p95_ms': 57.65, 'fps': 21.14, 'process_cpu_pct': 46.0}
+rtmw_l_simcc_cocktail14_256x192 LATENCY YES n= 3 {'threads': 12.0, 'streams': 1.0, 'requests': 1.0, 'median_ms': 54.04, 'p95_ms': 76.11, 'fps': 17.87, 'process_cpu_pct': 72.5}
+rtmw_l_simcc_cocktail14_256x192 LATENCY NO n= 3 {'threads': 6.0, 'streams': 1.0, 'requests': 1.0, 'median_ms': 43.48, 'p95_ms': 56.59, 'fps': 21.41, 'process_cpu_pct': 47.2}
+rtmw_l_simcc_cocktail14_256x192 THROUGHPUT default n= 3 {'threads': 12.0, 'streams': 6.0, 'requests': 6.0, 'fps': 23.52, 'process_cpu_pct': 68.7}
+rtmw_l_simcc_cocktail14_256x192 THROUGHPUT YES n= 3 {'threads': 12.0, 'streams': 6.0, 'requests': 6.0, 'fps': 22.35, 'process_cpu_pct': 62.5}
+rtmw_l_simcc_cocktail14_256x192 THROUGHPUT NO n= 3 {'threads': 6.0, 'streams': 6.0, 'requests': 6.0, 'fps': 23.84, 'process_cpu_pct': 40.5}
+rtmw_m_simcc_cocktail14_256x192 LATENCY default n= 3 {'threads': 6.0, 'streams': 1.0, 'requests': 1.0, 'median_ms': 38.03, 'p95_ms': 43.6, 'fps': 26.35, 'process_cpu_pct': 47.1}
+rtmw_m_simcc_cocktail14_256x192 LATENCY YES n= 3 {'threads': 12.0, 'streams': 1.0, 'requests': 1.0, 'median_ms': 35.71, 'p95_ms': 44.25, 'fps': 27.41, 'process_cpu_pct': 86.6}
+rtmw_m_simcc_cocktail14_256x192 LATENCY NO n= 3 {'threads': 6.0, 'streams': 1.0, 'requests': 1.0, 'median_ms': 36.96, 'p95_ms': 52.18, 'fps': 25.4, 'process_cpu_pct': 45.4}
+rtmw_m_simcc_cocktail14_256x192 THROUGHPUT default n= 3 {'threads': 12.0, 'streams': 6.0, 'requests': 6.0, 'fps': 32.55, 'process_cpu_pct': 78.3}
+rtmw_m_simcc_cocktail14_256x192 THROUGHPUT YES n= 3 {'threads': 12.0, 'streams': 6.0, 'requests': 6.0, 'fps': 28.75, 'process_cpu_pct': 70.8}
+rtmw_m_simcc_cocktail14_256x192 THROUGHPUT NO n= 3 {'threads': 6.0, 'streams': 6.0, 'requests': 6.0, 'fps': 34.77, 'process_cpu_pct': 45.6}
+max_abs_error 3.5762786865234375e-07
+changed_argmax 0.0
+False n= 3 {'requests': 1.0, 'median_ms': 85.31, 'p95_ms': 106.41, 'fps': 11.62, 'process_cpu_pct': 16.5}
+True n= 3 {'requests': 6.0, 'fps': 17.24, 'process_cpu_pct': 79.7}

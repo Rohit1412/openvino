@@ -1,0 +1,5 @@
+model,case,kernel,head1_us,head2_us,total_heads_us,median_ms,count
+rtmw_l,default,brgconv_avx512_f32,4632,9202,13834,59.063,100
+rtmw_l,jit,jit_avx512_f32,2857,5269,8126,54.221,100
+rtmw_m,default,brgconv_avx512_f32,3320,6053,9373,34.838,100
+rtmw_m,jit,jit_avx512_f32,1659,3683,5342,30.293,100

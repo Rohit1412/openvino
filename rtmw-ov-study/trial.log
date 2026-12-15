@@ -1,0 +1,4 @@
+rtmw_l_simcc_cocktail14_256x192.xml concurrent False crops 17 max error 1.0691583156585693e-06 changed peaks 0
+rtmw_l_simcc_cocktail14_256x192.xml concurrent True crops 17 max error 9.685754776000977e-07 changed peaks 0
+rtmw_m_simcc_cocktail14_256x192.xml concurrent False crops 17 max error 1.389533281326294e-06 changed peaks 0
+rtmw_m_simcc_cocktail14_256x192.xml concurrent True crops 17 max error 1.389533281326294e-06 changed peaks 0

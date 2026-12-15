@@ -1,0 +1,126 @@
+PR 40998 (2 files)
+tools/benchmark_tool/openvino/tools/benchmark/utils/utils.py
+tools/benchmark_tool/unit_tests/test_parse_value_for_virtual_device.py
+PR 39494 (2 files)
+tools/benchmark_tool/openvino/tools/benchmark/utils/utils.py
+tools/benchmark_tool/unit_tests/test_device_properties.py
+PR 40518 (2 files)
+tools/benchmark_tool/openvino/tools/benchmark/utils/inputs_filling.py
+tools/benchmark_tool/unit_tests/test_image_resize.py
+PR 40693 (2 files)
+tools/benchmark_tool/openvino/tools/benchmark/utils/utils.py
+tools/benchmark_tool/unit_tests/test_print_perf_counters_sort.py
++        perf_counts = [
++            rows = print_perf_counters_sort([perf_counts])
++        perf_counts = [
++            rows = print_perf_counters_sort([perf_counts])
++        perf_counts = [
++            rows = print_perf_counters_sort([perf_counts], sort_flag='no_sort')
++    def test_empty_perf_counts_list(self):
+PR 39558 (2 files)
+tools/benchmark_tool/openvino/tools/benchmark/utils/inputs_filling.py
+tools/benchmark_tool/unit_tests/test_image_resize.py
+PR 39517 (2 files)
+tools/benchmark_tool/openvino/tools/benchmark/utils/inputs_filling.py
+tools/benchmark_tool/unit_tests/test_random_boolean_inputs.py
+PR 40931 (2 files)
+tools/benchmark_tool/openvino/tools/benchmark/utils/utils.py
+tools/benchmark_tool/unit_tests/test_parse_value_for_virtual_device.py
+PR 40517 (2 files)
+tools/benchmark_tool/openvino/tools/benchmark/utils/statistics_report.py
+tools/benchmark_tool/unit_tests/test_statistics_report.py
+PR 41131 (1 files)
+PR 39928 (2 files)
+tools/benchmark_tool/openvino/tools/benchmark/utils/utils.py
+tools/benchmark_tool/unit_tests/test_string_to_device_properties.py
+PR 40661 (2 files)
+tools/benchmark_tool/openvino/tools/benchmark/utils/inputs_filling.py
+tools/benchmark_tool/unit_tests/test_inputs_filling.py
+PR 40835 (1 files)
+PR 40685 (2 files)
+tools/benchmark_tool/openvino/tools/benchmark/utils/inputs_filling.py
+tools/benchmark_tool/unit_tests/test_image_info_tensors.py
+PR 39516 (2 files)
+tools/benchmark_tool/openvino/tools/benchmark/utils/inputs_filling.py
+tools/benchmark_tool/unit_tests/test_named_input_mapping.py
+PR 38925 (2 files)
+tools/benchmark_tool/openvino/tools/benchmark/utils/utils.py
+tools/benchmark_tool/unit_tests/test_iteration_alignment.py
+PR 36693 (2 files)
+tools/benchmark_tool/openvino/tools/benchmark/utils/utils.py
+PR 40735 (2 files)
+tools/benchmark_tool/openvino/tools/benchmark/utils/utils.py
+tools/benchmark_tool/unit_tests/test_device_properties.py
+PR 40790 (6 files)
+PR 41027 (4 files)
+PR 40053 (11 files)
+PR 39393 (7 files)
+PR 38927 (2 files)
+tools/benchmark_tool/openvino/tools/benchmark/utils/utils.py
+tools/benchmark_tool/unit_tests/test_batch_detection.py
+PR 38920 (2 files)
+tools/benchmark_tool/openvino/tools/benchmark/utils/inputs_filling.py
+tools/benchmark_tool/unit_tests/test_unbatched_images.py
+PR 38918 (2 files)
+tools/benchmark_tool/openvino/tools/benchmark/utils/inputs_filling.py
+tools/benchmark_tool/unit_tests/test_binary_tensors.py
+PR 38928 (2 files)
+tools/benchmark_tool/openvino/tools/benchmark/utils/inputs_filling.py
+tools/benchmark_tool/unit_tests/test_automatic_input_mapping.py
+PR 38924 (2 files)
+tools/benchmark_tool/openvino/tools/benchmark/utils/statistics_report.py
+tools/benchmark_tool/unit_tests/test_csv_reports.py
+PR 38923 (2 files)
+tools/benchmark_tool/openvino/tools/benchmark/utils/statistics_report.py
+tools/benchmark_tool/unit_tests/test_average_counters.py
+PR 38921 (2 files)
+tools/benchmark_tool/openvino/tools/benchmark/utils/inputs_filling.py
+tools/benchmark_tool/unit_tests/test_dynamic_grayscale_images.py
+PR 38919 (2 files)
+tools/benchmark_tool/openvino/tools/benchmark/utils/inputs_filling.py
+tools/benchmark_tool/unit_tests/test_numpy_batch_axis.py
+PR 41035 (11 files)
+PR 38144 (2 files)
+tools/benchmark_tool/openvino/tools/benchmark/utils/utils.py
+tools/benchmark_tool/unit_tests/test_parse_value_per_device.py
+PR 38926 (2 files)
+tools/benchmark_tool/openvino/tools/benchmark/utils/inputs_filling.py
+tools/benchmark_tool/unit_tests/test_random_scalar_tensors.py
+PR 38922 (2 files)
+tools/benchmark_tool/openvino/tools/benchmark/utils/inputs_filling.py
+tools/benchmark_tool/unit_tests/test_image_info_tensors.py
+PR 41032 (7 files)
+PR 41030 (13 files)
+PR 40961 (3 files)
+PR 41029 (10 files)
+PR 40758 (2 files)
+PR 41104 (16 files)
+PR 38706 (1 files)
+PR 38815 (2 files)
+PR 39764 (3 files)
+PR 40077 (12 files)
+PR 40906 (8 files)
+PR 39813 (39 files)
+PR 40432 (65 files)
+PR 39417 (35 files)
+PR 12935 (1 files)
+tools/benchmark_tool/openvino/tools/benchmark/main.py
++    if not args.perf_hint == "none" and (arg_not_empty(args.number_streams, "") or arg_not_empty(args.number_threads, 0) or arg_not_empty(args.infer_threads_pinning, "")):
++        raise Exception("-nstreams, -nthreads and -pin options are fine tune options. To use them you " \
+-                        args.perf_hint = ""
++                        args.perf_hint = ''
+-                elif key not in config[device].keys() and args.api_type == "async" and not is_flag_set_in_command_line('hint'):
+PR 32401 (1 files)
+tools/benchmark_tool/openvino/tools/benchmark/main.py
+PR 10919 (1 files)
+PR 13396 (1 files)
+PR 38335 (1 files)
+tools/benchmark_tool/openvino/tools/benchmark/utils/utils.py
+PR 37244 (2 files)
+PR 36634 (11 files)
+PR 39620 (3 files)
+PR 39765 (1 files)
+PR 40149 (14 files)
+PR 40413 (6 files)
+PR 40495 (28 files)
+PR 35276 (22 files)

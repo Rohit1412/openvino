@@ -1,0 +1,10 @@
+rtmw_l_simcc_cocktail14_256x192.xml ['-hint', 'none', '-nthreads', '2'] {'INFERENCE_NUM_THREADS': '2'}
+rtmw_l_simcc_cocktail14_256x192.xml ['--perf_hint', 'none', '--number_threads', '2'] {'INFERENCE_NUM_THREADS': '2'}
+rtmw_l_simcc_cocktail14_256x192.xml ['--perf_hint=none', '--number_threads=2'] {'INFERENCE_NUM_THREADS': '2'}
+rtmw_m_simcc_cocktail14_256x192.xml ['-hint', 'none', '-nthreads', '2'] {'INFERENCE_NUM_THREADS': '2'}
+rtmw_m_simcc_cocktail14_256x192.xml ['--perf_hint', 'none', '--number_threads', '2'] {'INFERENCE_NUM_THREADS': '2'}
+rtmw_m_simcc_cocktail14_256x192.xml ['--perf_hint=none', '--number_threads=2'] {'INFERENCE_NUM_THREADS': '2'}
+squeezenet1.1-7.onnx ['-load_config', '<temporary-directory>/config.json'] {'INFERENCE_NUM_THREADS': '3', 'PERF_COUNT': 'YES', 'PERFORMANCE_HINT': 'LATENCY'}
+squeezenet1.1-7.onnx ['-load_config', '<temporary-directory>/config.json', '--perf_counts=false', '--perf_hint=none', '--number_threads=2'] {'INFERENCE_NUM_THREADS': '2', 'PERF_COUNT': 'NO'}
+squeezenet1.1-7.onnx ['--perf_hint=latency', '-api', 'async', '--number_infer_requests=2', '--load_from_file'] {'PERFORMANCE_HINT': 'LATENCY', 'PERFORMANCE_HINT_NUM_REQUESTS': '2'}
+squeezenet1.1-7.onnx ['--perf_counts_sort', 'sort'] {'PERF_COUNT': 'YES'}

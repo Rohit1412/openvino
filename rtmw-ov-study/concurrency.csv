@@ -1,0 +1,7 @@
+trial,concurrent,requests,count,fps,process_cpu_pct,median_ms,p95_ms
+1,False,1,47,11.74,16.5,82.41,107.37
+1,True,6,74,17.22,79.7,,
+2,True,6,76,18.06,81.3,,
+2,False,1,41,10.11,16.5,99.53,106.41
+3,False,1,47,11.62,16.6,85.31,90.33
+3,True,6,73,17.24,76.9,,

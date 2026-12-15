@@ -1,0 +1,14 @@
+# Local environments, models, and new output files. Reference data is tracked.
+.venv/
+.nightly/
+.ov/
+__pycache__/
+*.onnx
+*.bin
+*.xml
+*.whl
+*.zip
+runs/
+rerun-*/
+kernels-*/
+my-test-*.csv
